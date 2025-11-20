@@ -38,11 +38,7 @@ If the above instructions give you trouble, or if you would prefer to navigate t
 
 install dependencies
 ```
-npm install
-npm install node-fetch
-npm install express
-npm install moment
-npm install dotenv
+npm install node-fetch express moment dotenv
 npm install -g http-server
 ```
 
